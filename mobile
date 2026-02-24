@@ -1,0 +1,18 @@
+class mobile:
+    def swithon(self,brand):
+        print("swithing on",brand, "the mobile")
+
+    def swithcoff(self,brand,cost,color):
+        print("swithing off",brand, "the mobile cost is ",cost , "and its color is ",color)
+
+    def listenmusic(self , brand):
+        print("listening on ",brand,"the mobile")
+
+class function:
+    def callfun(self):
+        self.c=mobile()
+        self.c.swithon("iphone")
+        self.c.swithcoff("iphone",10000,"blue")
+        self.c.listenmusic("iphone")
+f=function()
+f.callfun()

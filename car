@@ -1,0 +1,28 @@
+class car:
+    def start(self):
+        print(" car start")
+    def gareshift(self , ge):
+        print( "gare shifted  to ",ge, "gare" )
+    def stop(self):
+        print( "car stoped")
+
+class Driver:
+
+    def drive(self):
+        self.c= car()
+        print("driver has a car")
+        self.c.start()
+        self.c.gareshift(1)
+        self.c.gareshift(3)
+        self.c.gareshift(5)
+        print("driver is at maximum speed")
+        self.c.gareshift(0)
+        self.c.stop()
+d=Driver()
+d.drive()
+
+
+
+
+
+
